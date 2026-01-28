@@ -1,0 +1,5 @@
+.env
+backend/.env
+backend/learning.db
+/node_modules
+/dist

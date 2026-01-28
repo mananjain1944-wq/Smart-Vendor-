@@ -1,0 +1,655 @@
+{
+  "summary": {
+    "total_records": 1518,
+    "unique_vendors": 23,
+    "potential_duplicates": 1,
+    "multi_factory_vendors": 19
+  },
+  "vendor_metrics": {
+    "ADORN SHOES": {
+      "Pass%_mean": 1.0,
+      "OQL%_mean": 0.0258,
+      "Defect%_mean": 0.0603,
+      "Total Defects_mean": 7.0769,
+      "FI Delay_mean": 5.0769,
+      "Order qty_mean": 18715.3846,
+      "Order qty_min": 7700,
+      "Order qty_max": 39100,
+      "Order qty_count": 26,
+      "Sample size_mean": 128.8462,
+      "total_first_audits": 26,
+      "rft_pass_count": 26,
+      "RFT_Percentage": 100.0
+    },
+    "ART INDIA": {
+      "Pass%_mean": 1.0,
+      "OQL%_mean": 0.0178,
+      "Defect%_mean": 0.038,
+      "Total Defects_mean": 6.7632,
+      "FI Delay_mean": 4.0526,
+      "Order qty_mean": 69914.1053,
+      "Order qty_min": 5088,
+      "Order qty_max": 275008,
+      "Order qty_count": 38,
+      "Sample size_mean": 186.0526,
+      "total_first_audits": 38,
+      "rft_pass_count": 38,
+      "RFT_Percentage": 100.0
+    },
+    "AVADAT APPARELS": {
+      "Pass%_mean": 1.0,
+      "OQL%_mean": 0.031,
+      "Defect%_mean": 0.0728,
+      "Total Defects_mean": 10.0,
+      "FI Delay_mean": -0.6538,
+      "Order qty_mean": 14230.5769,
+      "Order qty_min": 7171,
+      "Order qty_max": 32364,
+      "Order qty_count": 26,
+      "Sample size_mean": 150.1923,
+      "total_first_audits": 26,
+      "rft_pass_count": 26,
+      "RFT_Percentage": 100.0
+    },
+    "CREATIVE GARMENTS PVT LTD": {
+      "Pass%_mean": 1.0,
+      "OQL%_mean": 0.0415,
+      "Defect%_mean": 0.092,
+      "Total Defects_mean": 14.5,
+      "FI Delay_mean": 11.5,
+      "Order qty_mean": 29697.0,
+      "Order qty_min": 19798,
+      "Order qty_max": 39596,
+      "Order qty_count": 2,
+      "Sample size_mean": 162.5,
+      "total_first_audits": 2,
+      "rft_pass_count": 2,
+      "RFT_Percentage": 100.0
+    },
+    "DEFIANCE KNITTING INDUSTRIES PVT LTD": {
+      "Pass%_mean": 0.9859,
+      "OQL%_mean": 0.0308,
+      "Defect%_mean": 0.0598,
+      "Total Defects_mean": 8.5493,
+      "FI Delay_mean": -653.4429,
+      "Order qty_mean": 15401.1549,
+      "Order qty_min": 500,
+      "Order qty_max": 54710,
+      "Order qty_count": 71,
+      "Sample size_mean": 160.7324,
+      "total_first_audits": 70,
+      "rft_pass_count": 69,
+      "RFT_Percentage": 98.57
+    },
+    "INFINITE": {
+      "Pass%_mean": 0.9694,
+      "OQL%_mean": 0.0339,
+      "Defect%_mean": 0.0618,
+      "Total Defects_mean": 7.3571,
+      "FI Delay_mean": -449.5155,
+      "Order qty_mean": 16690.6327,
+      "Order qty_min": 1000,
+      "Order qty_max": 47700,
+      "Order qty_count": 98,
+      "Sample size_mean": 122.3469,
+      "total_first_audits": 95,
+      "rft_pass_count": 92,
+      "RFT_Percentage": 96.84
+    },
+    "KAPTURE HEADWEAR PVT LTD": {
+      "Pass%_mean": 1.0,
+      "OQL%_mean": 0.0312,
+      "Defect%_mean": 0.0625,
+      "Total Defects_mean": 2.0,
+      "FI Delay_mean": 0.0,
+      "Order qty_mean": 720.0,
+      "Order qty_min": 720,
+      "Order qty_max": 720,
+      "Order qty_count": 1,
+      "Sample size_mean": 32.0,
+      "total_first_audits": 1,
+      "rft_pass_count": 1,
+      "RFT_Percentage": 100.0
+    },
+    "KENTEX TEXTILE FABRICS": {
+      "Pass%_mean": 0.8349,
+      "OQL%_mean": 0.0759,
+      "Defect%_mean": 0.1247,
+      "Total Defects_mean": 18.0734,
+      "FI Delay_mean": 1.5872,
+      "Order qty_mean": 19187.5229,
+      "Order qty_min": 2628,
+      "Order qty_max": 79918,
+      "Order qty_count": 109,
+      "Sample size_mean": 147.5229,
+      "total_first_audits": 94,
+      "rft_pass_count": 78,
+      "RFT_Percentage": 82.98
+    },
+    "MARWAH ENTERPRISES": {
+      "Pass%_mean": 0.9184,
+      "OQL%_mean": 0.0447,
+      "Defect%_mean": 0.0778,
+      "Total Defects_mean": 10.5714,
+      "FI Delay_mean": -3.0816,
+      "Order qty_mean": 33388.9796,
+      "Order qty_min": 6000,
+      "Order qty_max": 100000,
+      "Order qty_count": 49,
+      "Sample size_mean": 147.0408,
+      "total_first_audits": 46,
+      "rft_pass_count": 42,
+      "RFT_Percentage": 91.3
+    },
+    "MEERA ENTERPRISES": {
+      "Pass%_mean": 1.0,
+      "OQL%_mean": 0.0362,
+      "Defect%_mean": 0.0707,
+      "Total Defects_mean": 8.7969,
+      "FI Delay_mean": 0.625,
+      "Order qty_mean": 18796.2656,
+      "Order qty_min": 3200,
+      "Order qty_max": 55000,
+      "Order qty_count": 64,
+      "Sample size_mean": 124.1406,
+      "total_first_audits": 64,
+      "rft_pass_count": 64,
+      "RFT_Percentage": 100.0
+    },
+    "NAMAN CHARI INDUSTRIES PVT LTD": {
+      "Pass%_mean": 1.0,
+      "OQL%_mean": 0.035,
+      "Defect%_mean": 0.0635,
+      "Total Defects_mean": 10.0,
+      "FI Delay_mean": 1.5,
+      "Order qty_mean": 36100.0,
+      "Order qty_min": 26600,
+      "Order qty_max": 45600,
+      "Order qty_count": 2,
+      "Sample size_mean": 162.5,
+      "total_first_audits": 2,
+      "rft_pass_count": 2,
+      "RFT_Percentage": 100.0
+    },
+    "NEW ZEEL FASHION WEAR PVT LTD": {
+      "Pass%_mean": 1.0,
+      "OQL%_mean": 0.0436,
+      "Defect%_mean": 0.1035,
+      "Total Defects_mean": 22.7333,
+      "FI Delay_mean": 0.6667,
+      "Order qty_mean": 14545.0,
+      "Order qty_min": 3771,
+      "Order qty_max": 26182,
+      "Order qty_count": 15,
+      "Sample size_mean": 243.0,
+      "total_first_audits": 15,
+      "rft_pass_count": 15,
+      "RFT_Percentage": 100.0
+    },
+    "PARAMOUNT FINETEX & IND": {
+      "Pass%_mean": 0.9574,
+      "OQL%_mean": 0.044,
+      "Defect%_mean": 0.0841,
+      "Total Defects_mean": 11.5532,
+      "FI Delay_mean": 1.9574,
+      "Order qty_mean": 28550.766,
+      "Order qty_min": 10000,
+      "Order qty_max": 45045,
+      "Order qty_count": 47,
+      "Sample size_mean": 146.4894,
+      "total_first_audits": 45,
+      "rft_pass_count": 43,
+      "RFT_Percentage": 95.56
+    },
+    "PARIDHI APPARELS PVT LTD": {
+      "Pass%_mean": 0.9651,
+      "OQL%_mean": 0.0461,
+      "Defect%_mean": 0.0908,
+      "Total Defects_mean": 11.4279,
+      "FI Delay_mean": 2.6943,
+      "Order qty_mean": 18154.8428,
+      "Order qty_min": 3000,
+      "Order qty_max": 46690,
+      "Order qty_count": 229,
+      "Sample size_mean": 132.7729,
+      "total_first_audits": 224,
+      "rft_pass_count": 216,
+      "RFT_Percentage": 96.43
+    },
+    "PERMESHWAR FASHIONS IMPEX": {
+      "Pass%_mean": 0.3333,
+      "OQL%_mean": 0.0793,
+      "Defect%_mean": 0.3446,
+      "Total Defects_mean": 34.1667,
+      "FI Delay_mean": -4.5,
+      "Order qty_mean": 9880.5,
+      "Order qty_min": 5885,
+      "Order qty_max": 15034,
+      "Order qty_count": 6,
+      "Sample size_mean": 102.5,
+      "total_first_audits": 4,
+      "rft_pass_count": 2,
+      "RFT_Percentage": 50.0
+    },
+    "PIU FASHION": {
+      "Pass%_mean": 0.9941,
+      "OQL%_mean": 0.0443,
+      "Defect%_mean": 0.0998,
+      "Total Defects_mean": 13.3432,
+      "FI Delay_mean": 2.5976,
+      "Order qty_mean": 25427.8876,
+      "Order qty_min": 6341,
+      "Order qty_max": 86240,
+      "Order qty_count": 169,
+      "Sample size_mean": 138.3136,
+      "total_first_audits": 167,
+      "rft_pass_count": 166,
+      "RFT_Percentage": 99.4
+    },
+    "PRATIBHA SWARAJ PVT LTD": {
+      "Pass%_mean": 1.0,
+      "OQL%_mean": 0.0328,
+      "Defect%_mean": 0.0785,
+      "Total Defects_mean": 9.04,
+      "FI Delay_mean": 2.44,
+      "Order qty_mean": 17295.4,
+      "Order qty_min": 4104,
+      "Order qty_max": 40800,
+      "Order qty_count": 25,
+      "Sample size_mean": 120.2,
+      "total_first_audits": 25,
+      "rft_pass_count": 25,
+      "RFT_Percentage": 100.0
+    },
+    "PRATIBHA SYNTEX LTD": {
+      "Pass%_mean": 0.995,
+      "OQL%_mean": 0.0395,
+      "Defect%_mean": 0.0929,
+      "Total Defects_mean": 11.385,
+      "FI Delay_mean": 2.245,
+      "Order qty_mean": 20126.85,
+      "Order qty_min": 1451,
+      "Order qty_max": 73200,
+      "Order qty_count": 200,
+      "Sample size_mean": 125.75,
+      "total_first_audits": 199,
+      "rft_pass_count": 198,
+      "RFT_Percentage": 99.5
+    },
+    "PRATUL OVERSEAS": {
+      "Pass%_mean": 1.0,
+      "OQL%_mean": 0.0138,
+      "Defect%_mean": 0.0375,
+      "Total Defects_mean": 5.25,
+      "FI Delay_mean": 1.75,
+      "Order qty_mean": 42200.0,
+      "Order qty_min": 32300,
+      "Order qty_max": 70800,
+      "Order qty_count": 4,
+      "Sample size_mean": 143.75,
+      "total_first_audits": 4,
+      "rft_pass_count": 4,
+      "RFT_Percentage": 100.0
+    },
+    "QUANTUM CREATIONS INC": {
+      "Pass%_mean": 1.0,
+      "OQL%_mean": 0.0107,
+      "Defect%_mean": 0.0193,
+      "Total Defects_mean": 3.5,
+      "FI Delay_mean": 1.8125,
+      "Order qty_mean": 103247.625,
+      "Order qty_min": 4125,
+      "Order qty_max": 692004,
+      "Order qty_count": 16,
+      "Sample size_mean": 222.1875,
+      "total_first_audits": 16,
+      "rft_pass_count": 16,
+      "RFT_Percentage": 100.0
+    },
+    "RADIUM CREATION PVT LTD": {
+      "Pass%_mean": 0.9765,
+      "OQL%_mean": 0.0332,
+      "Defect%_mean": 0.0709,
+      "Total Defects_mean": 10.4353,
+      "FI Delay_mean": -0.7692,
+      "Order qty_mean": 22676.6941,
+      "Order qty_min": 4200,
+      "Order qty_max": 144500,
+      "Order qty_count": 170,
+      "Sample size_mean": 197.3529,
+      "total_first_audits": 167,
+      "rft_pass_count": 163,
+      "RFT_Percentage": 97.6
+    },
+    "SHIVRAM IMPEX LLP": {
+      "Pass%_mean": 0.925,
+      "OQL%_mean": 0.0495,
+      "Defect%_mean": 0.0918,
+      "Total Defects_mean": 10.8583,
+      "FI Delay_mean": -2.6917,
+      "Order qty_mean": 18915.5667,
+      "Order qty_min": 3840,
+      "Order qty_max": 51401,
+      "Order qty_count": 120,
+      "Sample size_mean": 126.7917,
+      "total_first_audits": 114,
+      "rft_pass_count": 108,
+      "RFT_Percentage": 94.74
+    },
+    "YOKE APPARELS LLP": {
+      "Pass%_mean": 0.9355,
+      "OQL%_mean": 0.049,
+      "Defect%_mean": 0.0797,
+      "Total Defects_mean": 8.129,
+      "FI Delay_mean": 2.2581,
+      "Order qty_mean": 11352.2903,
+      "Order qty_min": 3950,
+      "Order qty_max": 22920,
+      "Order qty_count": 31,
+      "Sample size_mean": 104.1935,
+      "total_first_audits": 30,
+      "rft_pass_count": 28,
+      "RFT_Percentage": 93.33
+    }
+  },
+  "vendor_top_defects": {
+    "ADORN SHOES": {
+      "Glue Mark": 3.3333333333333335,
+      "Raw Edges / Flash": 2.923076923076923,
+      "Unbalancing": 2.5,
+      "Uncut/Loose Threads": 2.0,
+      "Btn, Btn Hole, Studs / Snaps/Bartack": 2.0
+    },
+    "ART INDIA": {
+      "Miscllenous": 5.5,
+      "Size shrinkage": 5.0,
+      "Mould mark/Shine Mark": 4.517241379310345,
+      "Air Bubble": 4.166666666666667,
+      "Damage": 3.2
+    },
+    "AVADAT APPARELS": {
+      "Uncut/Loose Threads": 4.6923076923076925,
+      "Incorrect Wash care /Missing washcare": 4.0,
+      "Broken/Skip/Pleat Stitches": 2.066666666666667,
+      "Poor Pressing/Crush": 2.0526315789473686,
+      "Miscllenous": 2.0
+    },
+    "CREATIVE GARMENTS PVT LTD": {
+      "Uncut/Loose Threads": 5.0,
+      "Broken/Skip/Pleat Stitches": 3.5,
+      "Unbalancing": 2.0,
+      "Handling/ Oil Stains": 2.0,
+      "Poor Pressing/Crush": 2.0
+    },
+    "DEFIANCE KNITTING INDUSTRIES PVT LTD": {
+      "Twisted Vamp /Garment": 9.0,
+      "Uncut/Loose Threads": 4.0476190476190474,
+      "Glue Mark": 3.5,
+      "Unbalancing": 2.75,
+      " Shape off": 2.5
+    },
+    "INFINITE": {
+      "Print Foil damage ": 9.0,
+      "Short Component": 4.333333333333333,
+      "Glue Mark": 3.2588235294117647,
+      "Toe Puff/StiffnerImpression ": 2.727272727272727,
+      "Miscllenous": 2.1666666666666665
+    },
+    "KAPTURE HEADWEAR PVT LTD": {
+      "Handling/ Oil Stains": 2.0
+    },
+    "KENTEX TEXTILE FABRICS": {
+      "Uncut/Loose Threads": 6.5,
+      "Print Foil damage ": 4.0,
+      "Fabric / Lace Defects": 3.4358974358974357,
+      "Crease Mark/Puckering/Wrinkle/Pinching/Waviness": 3.1666666666666665,
+      "Unbalancing": 3.0
+    },
+    "MARWAH ENTERPRISES": {
+      "Uncut/Loose Threads": 5.055555555555555,
+      "Miscllenous": 4.0,
+      " Shape off": 3.75,
+      "Open Seam /Run down Stitch": 3.375,
+      "Crease Mark/Puckering/Wrinkle/Pinching/Waviness": 3.0
+    },
+    "MEERA ENTERPRISES": {
+      "Glue Mark": 3.9074074074074074,
+      "Loose lacing": 3.0,
+      "Miscllenous": 2.7714285714285714,
+      "Handling/ Oil Stains": 2.739130434782609,
+      "Crease Mark/Puckering/Wrinkle/Pinching/Waviness": 2.5
+    },
+    "NAMAN CHARI INDUSTRIES PVT LTD": {
+      "Uncut/Loose Threads": 6.0,
+      "Fabric / Lace Defects": 2.0,
+      "Pin/Fabric/Needle hole": 2.0,
+      "Handling/ Oil Stains": 1.0
+    },
+    "NEW ZEEL FASHION WEAR PVT LTD": {
+      "Uncut/Loose Threads": 8.214285714285714,
+      "Handling/ Oil Stains": 4.428571428571429,
+      "Layer Stickers": 3.9,
+      "Shape out/Unevenness/Hiking": 3.75,
+      " Shape off": 2.6666666666666665
+    },
+    "PARAMOUNT FINETEX & IND": {
+      "Uncut/Loose Threads": 4.622222222222222,
+      " Shape off": 4.0,
+      "Handling/ Oil Stains": 3.1052631578947367,
+      "Miscllenous": 2.6666666666666665,
+      "Poor Pressing/Crush": 2.5
+    },
+    "PARIDHI APPARELS PVT LTD": {
+      "Uncut/Loose Threads": 4.513392857142857,
+      "Missing Tag / Incorrect Tag / Damage Tag/Incorrect or Missing sizer": 3.75,
+      "Glue Mark": 3.0,
+      "Over stitch": 2.5,
+      "Twisted Vamp /Garment": 2.3333333333333335
+    },
+    "PERMESHWAR FASHIONS IMPEX": {
+      "Uncut/Loose Threads": 21.333333333333332,
+      "Missing Tag / Incorrect Tag / Damage Tag/Incorrect or Missing sizer": 10.0,
+      "Pin/Fabric/Needle hole": 3.0,
+      "Glue Mark": 3.0,
+      "Fabric / Lace Defects": 2.3333333333333335
+    },
+    "PIU FASHION": {
+      "Measurement": 10.666666666666666,
+      "Uncut/Loose Threads": 4.550898203592815,
+      "Handling/ Oil Stains": 2.3645833333333335,
+      "Broken/Skip/Pleat Stitches": 2.2280701754385963,
+      "Joint Stitch": 2.1717171717171717
+    },
+    "PRATIBHA SWARAJ PVT LTD": {
+      "Uncut/Loose Threads": 2.5217391304347827,
+      "Raw Edges / Flash": 2.2,
+      "Shape out/Unevenness/Hiking": 2.0,
+      "Fabric / Lace Defects": 2.0,
+      "Unbalancing": 1.7777777777777777
+    },
+    "PRATIBHA SYNTEX LTD": {
+      "Uncut/Loose Threads": 2.607142857142857,
+      " Shape off": 2.234782608695652,
+      "Shape out/Unevenness/Hiking": 2.097560975609756,
+      "Handling/ Oil Stains": 2.053030303030303,
+      "Btn, Btn Hole, Studs / Snaps/Bartack": 2.0
+    },
+    "PRATUL OVERSEAS": {
+      "Uncut/Loose Threads": 3.3333333333333335,
+      "Air Bubble": 3.0,
+      "Miscllenous": 3.0,
+      " Shape off": 2.0,
+      "Short Component": 2.0
+    },
+    "QUANTUM CREATIONS INC": {
+      "Crease Mark/Puckering/Wrinkle/Pinching/Waviness": 2.0,
+      "Shade": 2.0,
+      "Btn, Btn Hole, Studs / Snaps/Bartack": 2.0,
+      "Short Component": 2.0,
+      "Missing Tag / Incorrect Tag / Damage Tag/Incorrect or Missing sizer": 1.75
+    },
+    "RADIUM CREATION PVT LTD": {
+      "Layer Stickers": 16.0,
+      "Mould mark/Shine Mark": 5.878787878787879,
+      "Miscllenous": 4.627906976744186,
+      "Missing Tag / Incorrect Tag / Damage Tag/Incorrect or Missing sizer": 4.0,
+      "Shade": 3.0
+    },
+    "SHIVRAM IMPEX LLP": {
+      "Twisted Vamp /Garment": 6.666666666666667,
+      "Uncut/Loose Threads": 4.413043478260869,
+      "Mould mark/Shine Mark": 4.0,
+      "Layer Stickers": 4.0,
+      "Toe Puff/StiffnerImpression ": 3.5
+    },
+    "YOKE APPARELS LLP": {
+      "Shade": 7.5,
+      "Uncut/Loose Threads": 3.7,
+      "Crease Mark/Puckering/Wrinkle/Pinching/Waviness": 2.1875,
+      "Twisted Vamp /Garment": 2.0,
+      "Loose lacing": 2.0
+    }
+  },
+  "potential_duplicates": [
+    {
+      "vendor1": "MEERA ENTERPRISES",
+      "vendor2": "MARWAH ENTERPRISES",
+      "similarity": 0.8571428571428571,
+      "recommendation": "LIKELY SAME VENDOR"
+    }
+  ],
+  "multi_factory_vendors": {
+    "ADORN SHOES": [
+      "KALHER",
+      "SWARAJ COMPLEX",
+      "virar",
+      "BIWANDIE"
+    ],
+    "ART INDIA": [
+      "GHATKOPAR",
+      "ghatkopar",
+      "GHATKOPER"
+    ],
+    "AVADAT APPARELS": [
+      "AHMEDABAD",
+      "Ahmedabad"
+    ],
+    "DEFIANCE KNITTING INDUSTRIES PVT LTD": [
+      "AMBERNATH",
+      "AMBRNATH",
+      "AMBARNATH",
+      "Ambernath",
+      "AMBERNATH ",
+      "ABMERNATH"
+    ],
+    "INFINITE": [
+      "UNIT1",
+      "KALHER",
+      "UNIT 1",
+      "Kalher",
+      "KAHER",
+      "BHIWANDIE"
+    ],
+    "KENTEX TEXTILE FABRICS": [
+      "KALHER",
+      "UNIT-1",
+      "Kalher"
+    ],
+    "MARWAH ENTERPRISES": [
+      "VASAI",
+      "vasai",
+      "Vasai",
+      "VIRAR"
+    ],
+    "MEERA ENTERPRISES": [
+      "VIRAR",
+      "OLD",
+      "virar",
+      "VASAI",
+      "Virar",
+      "VIRIAR"
+    ],
+    "NEW ZEEL FASHION WEAR PVT LTD": [
+      "CHAYYAN",
+      "BADNAWAR",
+      "Dhar, Madhya Pradesh",
+      "CHAYYAN/BADNAWAR/MP"
+    ],
+    "PARAMOUNT FINETEX & IND": [
+      "Dombivoli",
+      "DOMBIVALI",
+      "BADLAPUR",
+      "DOBIVLI",
+      "DOMBIVLI",
+      "DOMBIVLAI",
+      "DOMBIWALI"
+    ],
+    "PARIDHI APPARELS PVT LTD": [
+      "SONALE",
+      "UNIT1-KALHER",
+      "CREATIVE GARMENTS",
+      "UNIT 1",
+      "Unit-AN",
+      "Unit-T",
+      "UNIT-AN",
+      "Sonale",
+      "KALHER-BD",
+      "KALYAN",
+      "KALHER",
+      "KALHER T GALA",
+      "sonale",
+      "Kalher",
+      "SONALE (QNH)"
+    ],
+    "PIU FASHION": [
+      "Umbergaon",
+      "ASHMITA",
+      "DAMAN",
+      "UMBERGAON"
+    ],
+    "PRATIBHA SWARAJ PVT LTD": [
+      "P6",
+      "SWARAJ"
+    ],
+    "PRATIBHA SYNTEX LTD": [
+      "P6",
+      "p6",
+      "SWARAJ"
+    ],
+    "PRATUL OVERSEAS": [
+      "LOWERPAREL",
+      "LOWER PAREL"
+    ],
+    "QUANTUM CREATIONS INC": [
+      "DAPODE",
+      "Dapode",
+      "DAPODE BHIWANDI",
+      "BHIWANDI",
+      "DAPODE ,BHIWANDI",
+      "DAPODE "
+    ],
+    "RADIUM CREATION PVT LTD": [
+      "Umbergaon",
+      "UMBERGAON",
+      "TUMB"
+    ],
+    "SHIVRAM IMPEX LLP": [
+      "NAHUR",
+      "Badlapur",
+      "BHUNDUP",
+      "BADLAPUR",
+      "Bhundup",
+      "KALHER",
+      "SONALE",
+      "SONALE (SAIRAJ)",
+      "Bhandup",
+      "BADLAPIR",
+      "BHANDUP"
+    ],
+    "YOKE APPARELS LLP": [
+      "KALYAN",
+      "ASMITA PARK",
+      "KALAYN "
+    ]
+  }
+}
